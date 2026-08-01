@@ -247,10 +247,7 @@ export default function AICoach({ progress, username }) {
               </div>
               <div style={{ color: '#94a3b8', fontSize: '0.75rem' }}>Your personal learning buddy</div>
             </div>
-            <div style={{ marginLeft: 'auto', display: 'flex', alignItems: 'center', gap: 4 }}>
-              <Sparkles size={14} color="#f472b6" />
-              <span style={{ color: '#94a3b8', fontSize: '0.72rem' }}>Powered by Gemini</span>
-            </div>
+
           </div>
 
           {/* Progress pill — small context strip */}
